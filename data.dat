@@ -1,0 +1,12 @@
+Nguyen Van Kinh, nam, 1940, 2015, NULL
+Nguyen Van Thanh, nam, 1965, 0, Nguyen Van Kinh
+Nguyen Van Hoang, nam, 1990, 0, Nguyen Van Thanh
+Nguyen Hoang Hai, nam, 1993, 0, Nguyen Van Thanh
+Nguyen Ngoc Anh, nu, 2018, 0, Nguyen Hoang Hai
+Nguyen Bao Long, nam, 2020, 0, Nguyen Hoang Hai
+Nguyen Van Tin, nam, 1968, 0, Nguyen Van Kinh
+Nguyen Van Nam, nam, 1995, 0, Nguyen Van Tin
+Nguyen Duc Tri, nam, 2022, 0, Nguyen Van Nam
+Nguyen Thi Phuong, nu, 1998, 0, Nguyen Van Tin
+Nguyen Thi Hoa, nu, 1972, 0, Nguyen Van Kinh
+
